@@ -16,9 +16,9 @@
 
 ## Ideas to try
 
-**1. Would it know it is broken?** Radiation can flip bits in the memory that holds a model. If a damaged multimodal model still writes fluent answers, can it notice that something is wrong before anyone trusts it?
+**1. Would it know it is broken?** Satellites can take more photos than they can send home. An onboard model could send only its conclusion, such as "no wildfire here". If radiation has damaged that model, can it notice before people on the ground trust a wrong answer?
 
-First experiment: flip random bits in a small open model, count the answers that are fluent but wrong, then test whether about 20 images with known answers can reveal the damage.
+First experiment: flip random bits in a small open model that answers questions about satellite photos, count the answers that are fluent but wrong, then test whether about 20 photos with known answers can reveal the damage.
 
 **2. Go, probe or stop?** A rover stuck in soft sand may never get out. When a small onboard multimodal model is unsure about the ground, can it look again or test the surface with a wheel before it commits?
 
