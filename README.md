@@ -12,6 +12,7 @@
 | **Kosmind-Vision** | Planetary and deep-space vision |
 | **Kosmind-Gen** | Generative AI and 3D worlds |
 | **Kosmind-Rover** | Multimodal models that directly drive rovers, drones and robot arms |
+| **Kosmind-Compute** | Running AI in space with little power and constant radiation |
 
 ## Ideas to try
 
