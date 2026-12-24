@@ -12,3 +12,11 @@
 | **Kosmind-Vision** | Planetary and deep-space vision |
 | **Kosmind-Gen** | Generative AI and 3D worlds |
 | **Kosmind-Rover** | Multimodal models that directly drive rovers, drones and robot arms |
+
+## Ideas to try
+
+**Go, probe or stop?** A rover stuck in soft sand may never get out. When a small onboard multimodal model is unsure about the ground, can it look again or test the surface with a wheel before it commits?
+
+First experiment: ask small open models to spot sand in [AI4Mars](https://zenodo.org/records/15995036) photos and say how sure they are, then compare them with an ordinary classifier.
+
+[Read the full idea](https://kosmindx.github.io/#ideas) or write to [KosmindX@gmail.com](mailto:KosmindX@gmail.com) to work on it with us.
