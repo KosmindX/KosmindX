@@ -1,4 +1,4 @@
-<p align="center"><a href="https://kosmindx.github.io"><img src="https://raw.githubusercontent.com/KosmindX/KosmindX.github.io/main/assets/logo.png?v=2" width="220" alt="KosmindX"></a></p>
+<p align="center"><a href="https://kosmindx.github.io"><img src="https://raw.githubusercontent.com/KosmindX/KosmindX.github.io/main/assets/logo.png?v=3" width="220" alt="KosmindX"></a></p>
 
 <h1 align="center">KosmindX</h1>
 <p align="center">AI for exploring space<br>用 AI 探索宇宙</p>
