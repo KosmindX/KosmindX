@@ -16,8 +16,12 @@
 
 ## Ideas to try
 
-**Go, probe or stop?** A rover stuck in soft sand may never get out. When a small onboard multimodal model is unsure about the ground, can it look again or test the surface with a wheel before it commits?
+**1. Go, probe or stop?** A rover stuck in soft sand may never get out. When a small onboard multimodal model is unsure about the ground, can it look again or test the surface with a wheel before it commits?
 
 First experiment: ask small open models to spot sand in [AI4Mars](https://zenodo.org/records/15995036) photos and say how sure they are, then compare them with an ordinary classifier.
 
-[Read the full idea](https://kosmindx.github.io/#ideas) or write to [KosmindX@gmail.com](mailto:KosmindX@gmail.com) to work on it with us.
+**2. Would it know it is broken?** Radiation can flip bits in the memory that holds a model. If a damaged multimodal model still writes fluent answers, can it notice that something is wrong before anyone trusts it?
+
+First experiment: flip random bits in a small open model, count the answers that are fluent but wrong, then test whether about 20 images with known answers can reveal the damage.
+
+[Read the full ideas](https://kosmindx.github.io/#ideas) or write to [KosmindX@gmail.com](mailto:KosmindX@gmail.com) to work on them with us.
